@@ -1,5 +1,6 @@
-# Places to find us:
-### Data Frog Central:
-[![Data Frog Central Subreddit](reddit-logo.png)](https://www.reddit.com/r/DataFrogCentral/) [![Data Frog Central Discord](discord-logo.png)](https://data-frog-central.github.io/)
-### Trademarked69:
-[![Trademarked69 Github](github-logo.png)](https://github.com/Trademarked69/) [![Data Frog Central Subreddit](reddit-logo.png)](https://www.reddit.com/user/Desoxyn-Trademarked/)
+### Places to find us:
+| **Data Frog Central** | **Trademarked69** |
+| :---: | :---: |
+| [<img src="https://cdn.simpleicons.org/discord" alt="Data Frog Central Discord Server" width="64" height="64">](https://discord.gg/jFZGPSfjXr) [<img src="https://cdn.simpleicons.org/reddit" alt="Data Frog Central Subreddit" width="64" height="64">](https://www.reddit.com/r/DataFrogCentral/)<br>[![Data Frog Central wiki](https://img.shields.io/badge/Data%20Frog%20Central-wiki-00ffff)](https://data-frog-central.github.io/wiki.html)<br>[![Data Frog Central links](https://img.shields.io/badge/Data%20Frog%20Central-links-00ffff)](https://data-frog-central.github.io/) | [<img src="https://cdn.simpleicons.org/github/181717/ffffff" alt="Trademarked69 Github" width="64" height="64">](https://github.com/Trademarked69/) [<img src="https://cdn.simpleicons.org/reddit" alt="Trademarked69 Reddit" width="64" height="64">](https://www.reddit.com/user/Desoxyn-Trademarked/)<br>[<img src="https://cdn.simpleicons.org/githubpages/222222/ffffff?viewbox=auto" alt="Trademarked69 Github Pages" height="25">](https://trademarked69.github.io/) |
+### Major projects:
+[<img src="https://raw.githubusercontent.com/Data-Frog-Central/NocturnalRTOS/refs/heads/Nocturnal/tools/boot_logo.png" alt="Phobos on NocturnalRTOS" height="128">](https://github.com/Data-Frog-Central/NocturnalRTOS/releases/latest)
